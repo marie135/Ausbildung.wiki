@@ -20,3 +20,8 @@ mit:
 * v = Geschwindigkeit [m/s]
 * ![v't=s''t=at](http://www.sciweavers.org/download/Tex2Img_1465475543.jpg) = Beschleunigung [m/s^2]
 * ![V0](http://www.sciweavers.org/download/Tex2Img_1465475039.jpg) = Startgeschwindigkeit [m]
+
+###Beschleunigung:
+
+* bei einer gleichmäßig beschleunigten Bewegung ist a konstant.
+* ![v](http://www.sciweavers.org/download/Tex2Img_1465483133.jpg)
