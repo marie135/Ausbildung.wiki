@@ -1,7 +1,7 @@
 #Aufgaben 
 
 ##Donnerstag, 9.6.
-+ Arten Koodinatensysteme
++ ~~Arten Koodinatensysteme~~
 + griechiche Buchstaben auswendig lernen
 + ~~Wiki: Beschleunigung~~
 + SI Prä-/Suffixe
