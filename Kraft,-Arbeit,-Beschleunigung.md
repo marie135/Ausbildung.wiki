@@ -4,8 +4,8 @@
 + Energie: "Konservierte Arbeit"
 
 ##Formeln
-+ Kraft: ![kraft](http://www.sciweavers.org/download/Tex2Img_1465483641.jpg)
-+ Arbeit: ![Arbeit](http://www.sciweavers.org/download/Tex2Img_1465483700.jpg)
++ Kraft: ![Kraft](http://www.sciweavers.org/download/Tex2Img_1465486870.jpg)
++ Arbeit: ![Arbeit](http://www.sciweavers.org/download/Tex2Img_1465486974.jpg)
 
 ##Newtonsche Gesetze
 1. Ein Körper verharrt im Zustand der Ruhe oder der gleichförmig geradlinigen Translation, sofern er nicht durch einwirkende Kräfte zur Änderung seines Zustands gezwungen wird.
