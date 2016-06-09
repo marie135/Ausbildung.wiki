@@ -1,8 +1,4 @@
-
-
-http://www.sciweavers.org/free-online-latex-equation-editor
-
-##Inhalt
+#Inhalt
 [[Das Berufsbild des Industrieelektrikers]]
 
 [[Organigramm und Prozesslandkarte]]
