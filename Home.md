@@ -1,5 +1,4 @@
 #Das Berufsbild des Industrieelektrikers
-![](http://bit.ly/1Oeirxz)
 
 ##Inhalt
 [[Ausbildung]]
