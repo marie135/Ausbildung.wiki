@@ -20,6 +20,7 @@ mit:
 * v = Geschwindigkeit [m/s]
 * ![v't=s''t=at](http://www.sciweavers.org/download/Tex2Img_1465475543.jpg) = Beschleunigung [m/s^2]
 * ![V0](http://www.sciweavers.org/download/Tex2Img_1465475039.jpg) = Startgeschwindigkeit [m]
+* Durch Integration erhält man die oben stehende Gleichung für die Strecke.
 
 ###Beschleunigung:
 
