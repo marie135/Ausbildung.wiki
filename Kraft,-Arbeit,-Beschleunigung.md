@@ -1,8 +1,8 @@
 ## Definitionen
 + Kraft: Kraft ist gleich Masse mal Beschleunigung.
-+ Energie: "Konservierte Arbeit"
 + Arbeit: Kraft entlang eines Weges
++ Energie: "Konservierte Arbeit"
 
 ##Formeln
-+ ![kraft](http://www.sciweavers.org/download/Tex2Img_1465483641.jpg)
-+ ![Arbeit](http://www.sciweavers.org/download/Tex2Img_1465483700.jpg)
++ Kraft: ![kraft](http://www.sciweavers.org/download/Tex2Img_1465483641.jpg)
++ Arbeit: ![Arbeit](http://www.sciweavers.org/download/Tex2Img_1465483700.jpg)
