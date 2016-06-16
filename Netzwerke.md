@@ -19,7 +19,7 @@ In einem Netzwerk können nicht zwei Geräte gleichzeitig ein Signal senden. Des
 
 ##Bus
 + ###I^2C
-Es gibt einen Master und Slaves. Diese sind durch SCL und SDA Leitungen verbunden. SCL ist die Abkürzung für Signal Clock und ist die Taktleitung für den Bus. SDA steht für Signal Data und ist die Datenleitung. Da es eine Taktleitung gibt handelt es sich um eine Synchrone Datenübertragung. Es ist ein einfaches Prinzip, auf dem CANbus aufbaut.
+Es gibt einen Master und Slaves. Diese sind durch SCL und SDA Leitungen verbunden. SCL ist die Abkürzung für Signal Clock und ist die Taktleitung für den Bus. SDA steht für Signal Data und ist die Datenleitung. Da es eine Taktleitung gibt handelt es sich um eine Synchrone Datenübertragung. Es ist ein einfaches Prinzip, auf dem CANbus aufbaut. (http://www.cc-zwei.de/wiki/index.php?title=I2C_Bus_Hintergrundwissen)
 
 + ###CAN
 Can ist erweiteres I^2C. Um Fehler zu vermeiden sind Leitungen ummantelt, es gibt mehr Spannung und diffenrenziale Signale, also zwei die voneinander abgezogen werden (siehe Aufzeichnungen).
