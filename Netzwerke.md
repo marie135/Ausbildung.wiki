@@ -32,3 +32,9 @@ Es gibt einen Master und Slaves, die durch MOSI bzw. MISO Leitungen verbunden si
 
 ##IP-Adressen
 IP-Adressen für Heimnetze fangen meistens mit 192.168.0.0 an. Die letzten beiden Stellen gehen bis 255, dabei gibt die 3. Stelle die Anzahl an Netzwerken und die letzt Stelle die Anzahl an Geräten an.
+
+##RJ-Steckverbindungen
++ von FCC (US-amerikanischen Federal Communications Commission) genormt
++ Steckverbindungen für Telekommunikation
++ RJ = registered jack (genormte Buchse)
++ RJ45: Computernetzwerke
