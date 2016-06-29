@@ -1,0 +1,1 @@
+Durch den Hausanschlusskasten ist ein Haus mit dem öffentlichen Stromnetz verbunden. Von dort führt eine Leitung zur Hauptverteilung (Stromzähler,...). Dazwischen werden zum Beispiel Leitungsschutzschalter eingebaut.
