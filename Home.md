@@ -26,3 +26,28 @@
 [[Aufgaben]]
 
 [Praktikumsplan](https://github.com/auto-intern/aiIntern/wiki/Marie)
+
+[[Spannung]]
+
+[[Stromstärke]]
+
+[[Widerstand]] / [[Leitwert]]
+
+[[Frequenz]]
+
+[[Ladung]]
+
+[[Joulsches Gesetz]]
+
+[[Leistung]]
+
+[[Elektrostatische Aufladung]]
+
+[[Leitungsschutzschalter]]
+
+[[RCD-Schalter]]
+
+[[Verlegearten]]
+
+[[Strombelastbarkeit]]
+
