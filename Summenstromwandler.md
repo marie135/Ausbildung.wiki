@@ -1,0 +1,1 @@
+Ein Summenstromwandler im RCD addiert die zum und vom Verbraucher fließenden Ströme. Bei einer intakten Anlage beträgt die Summe null. Wird jedoch ein Strom durch die PE-Leitung richtung Erde geleitet, fließt weniger Strom vom Verbraucher zurück als hin, und die Summe ist ungleich null, wodurch der RCD die Stromzufuhr abschaltet.
