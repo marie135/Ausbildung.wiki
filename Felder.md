@@ -1,0 +1,2 @@
+#Felder
+Ein Feld ist die Zuordnung einer Eigenschaft eines Raumes. Es gibt Skalar- und Vektorfelder. Skalarfelder haben keine Richtung, wie zum Beispiel ein Temperaturfeld, während es bei Vektorfeldern eine Richtung gibt, wie beim Magnetfeld.
