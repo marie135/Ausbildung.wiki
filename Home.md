@@ -32,6 +32,8 @@
 
 >>[[Ohmsches Gesetz]]
 
+>>[[Kirchhoffsche Gesetze]]
+
 >####Sonstiges
 
 >>[[Bewegungsgleichungen]]
