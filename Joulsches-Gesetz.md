@@ -1,0 +1,1 @@
+Das Stromwärmegesetz nach James Prescott Joule besagt, dass die erzeugte Wärme in einem Stromkreis proportional zur Leistung ist. Daraus ergibt sich  Q=R·I^2·t, bzw. Q=U·I·t.
