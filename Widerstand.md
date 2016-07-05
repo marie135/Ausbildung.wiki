@@ -9,3 +9,5 @@ Widerstände werden zum Beispiel verwendet, um den Strom in einem Stromkreis zu 
 Auf Widerständen findet man oft farbige Ringe. Diese geben an wie stark der Widerstand ist. 
 
 ![Farbcodierung](http://gfs.khmeyberg.de/1213/1213Klasse8dPh/1213Material8dPh/201212178dPh01.png)
+
+http://gfs.khmeyberg.de/1213/1213Klasse8dPh/1213Material8dPh/201212178dPh01.png
