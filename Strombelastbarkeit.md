@@ -1,0 +1,2 @@
+Beim Verlegen von Kabeln ist es wichtig die Strombelastbarkeit zu kennen, um vor Bränden durch Überhitzung zu schützen. Die Strombelastbarkeit hängt von der Verlegeart, dem Querschnitt und dem Material des Kabels ab. Dazu gibt es Tabellen, aus denen man dies ablesen kann.
+![](http://www.passatkomfort.de/Daten/Nennstroeme.jpg)
