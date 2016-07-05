@@ -30,7 +30,7 @@
 
 >>[[Maxwell Gleichungen]]
 
->>[[Ohmsche Gesetz]]
+>>[[Ohmsches Gesetz]]
 
 >####Sonstiges
 
