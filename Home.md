@@ -1,57 +1,60 @@
 #Inhalt
+
 [[Home]]
 
-[[Das Berufsbild des Industrieelektrikers]]
+###Physik/Elektrotechnik
+>[[Bewegungsgleichungen]]
 
-[[Organigramm und Prozesslandkarte]]
+>[[Kraft, Arbeit, Beschleunigung]]
 
-[[Bewegungsgleichungen]]
+>[[Koordinatensysteme]]
 
-[[Kraft, Arbeit, Beschleunigung]]
+>[[Präfixe und Suffixe im Internationalen Einheitssystem]]
 
-[[Koordinatensysteme]]
+>[[Generator]]
 
-[[Präfixe und Suffixe im Internationalen Einheitssystem]]
+>[[Felder]]
 
-[[Generator]]
+>[[Netzwerke]]
 
-[[Felder]]
+>[[Topologie]]
 
-[[Aufgaben Sekretariat]]
+>[[Messungen]]
 
-[[Netzwerke]]
+>[[Spannung]]
 
-[[Topologie]]
+>[[Stromstärke]]
 
-[[Messungen]]
+>[[Widerstand]] / [[Leitwert]]
+
+>[[Frequenz]]
+
+>[[Ladung]]
+
+>[[Joulsches Gesetz]]
+
+>[[Leistung]]
+
+>[[Elektrostatische Aufladung]]
+
+>[[Leitungsschutzschalter]]
+
+>[[RCD-Schalter]]
+
+>[[Verlegearten]]
+
+>[[Strombelastbarkeit]]
+
+###Betrieb
+>[[Das Berufsbild des Industrieelektrikers]]
+
+>[[Aufgaben Sekretariat]]
+
+>[[Organigramm und Prozesslandkarte]]
+
+>[Praktikumsplan](https://github.com/auto-intern/aiIntern/wiki/Marie)
+
+>[[Aufgaben]]
 
 [[Sonstiges]]
-
-[[Aufgaben]]
-
-[Praktikumsplan](https://github.com/auto-intern/aiIntern/wiki/Marie)
-
-[[Spannung]]
-
-[[Stromstärke]]
-
-[[Widerstand]] / [[Leitwert]]
-
-[[Frequenz]]
-
-[[Ladung]]
-
-[[Joulsches Gesetz]]
-
-[[Leistung]]
-
-[[Elektrostatische Aufladung]]
-
-[[Leitungsschutzschalter]]
-
-[[RCD-Schalter]]
-
-[[Verlegearten]]
-
-[[Strombelastbarkeit]]
 
