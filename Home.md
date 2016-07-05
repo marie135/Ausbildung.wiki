@@ -2,48 +2,56 @@
 
 [[Home]]
 
+[[Sonstiges]]
+
 ###Physik/Elektrotechnik
->[[Bewegungsgleichungen]]
 
->[[Kraft, Arbeit, Beschleunigung]]
+>####Physikalische Größen
 
->[[Koordinatensysteme]]
+>>[[Kraft, Arbeit, Beschleunigung]]
 
->[[Präfixe und Suffixe im Internationalen Einheitssystem]]
+>>[[Leistung]]
 
->[[Generator]]
+>>[[Stromstärke]]
 
->[[Felder]]
+>>[[Spannung]]
 
->[[Netzwerke]]
+>>[[Widerstand]] / [[Leitwert]]
 
->[[Topologie]]
+>>[[Ladung]]
 
->[[Messungen]]
+>>[[Frequenz]]
 
->[[Spannung]]
+> ####Sonstiges
 
->[[Stromstärke]]
+>>[[Bewegungsgleichungen]]
 
->[[Widerstand]] / [[Leitwert]]
+>>[[Koordinatensysteme]]
 
->[[Frequenz]]
+>>[[Präfixe und Suffixe im Internationalen Einheitssystem]]
 
->[[Ladung]]
+>>[[Generator]]
 
->[[Joulsches Gesetz]]
+>>[[Felder]]
 
->[[Leistung]]
+>>[[Netzwerke]]
 
->[[Elektrostatische Aufladung]]
+>>[[Topologie]]
 
->[[Leitungsschutzschalter]]
+>>[[Messungen]]
 
->[[RCD-Schalter]]
+>>[[Joulsches Gesetz]]
 
->[[Verlegearten]]
+>>[[Elektrostatische Aufladung]]
 
->[[Strombelastbarkeit]]
+>>[[Leitungsschutzschalter]]
+
+>>[[RCD-Schalter]]
+
+>>[[Verlegearten]]
+
+>>[[Strombelastbarkeit]]
+
 
 ###Betrieb
 >[[Das Berufsbild des Industrieelektrikers]]
@@ -56,5 +64,5 @@
 
 >[[Aufgaben]]
 
-[[Sonstiges]]
+
 
