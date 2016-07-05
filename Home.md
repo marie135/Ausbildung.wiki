@@ -62,7 +62,3 @@
 
 >[Praktikumsplan](https://github.com/auto-intern/aiIntern/wiki/Marie)
 
->[[Aufgaben]]
-
-
-
