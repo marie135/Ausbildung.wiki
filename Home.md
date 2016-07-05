@@ -22,7 +22,17 @@
 
 >>[[Frequenz]]
 
-> ####Sonstiges
+>####Gesetze
+
+>>[[Joulsches Gesetz]]
+
+>>[[Newtonsche Gesetze]]
+
+>>[[Maxwell Gleichungen]]
+
+>>[[Ohmsche Gesetz]]
+
+>####Sonstiges
 
 >>[[Bewegungsgleichungen]]
 
@@ -39,8 +49,6 @@
 >>[[Topologie]]
 
 >>[[Messungen]]
-
->>[[Joulsches Gesetz]]
 
 >>[[Elektrostatische Aufladung]]
 
