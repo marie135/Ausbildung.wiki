@@ -40,7 +40,7 @@
 
 >>[[Koordinatensysteme]]
 
->>[[Präfixe und Suffixe im Internationalen Einheitssystem]]
+>>[[Präfixe im Internationalen Einheitssystem]]
 
 >>[[Generator]]
 
