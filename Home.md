@@ -12,6 +12,8 @@
 
 >>[[Hello World!]]
 
+>>[[meinname]]
+
 >>[[Disko]]
 
 >>[[Taschenrechner]]
