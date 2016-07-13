@@ -4,6 +4,20 @@
 
 [[Sonstiges]]
 
+###C++
+
+>####Desktop Projekte
+
+>>[[Hello World!]]
+
+>>[[Disko]]
+
+>>[[Taschenrechner]]
+
+>####Embedded Projekte
+
+>>[[Blinki]]
+
 ###Physik/Elektrotechnik
 
 >####Physikalische Größen
