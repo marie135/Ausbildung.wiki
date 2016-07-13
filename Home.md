@@ -22,6 +22,8 @@
 
 >>[[Frequenz]]
 
+>>[[Energie]]
+
 >####Gesetze
 
 >>[[Joulsches Gesetz]]
