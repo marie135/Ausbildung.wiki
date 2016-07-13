@@ -1,9 +1,12 @@
 #Funktion
-Das Programm schreibt "Hello, world!"
+Das Programm schreibt "Hello, world!".
 
 #Gelernt
 + include
-+ main
++ int main () {}
 + std::cout
++ system("pause")
++ ; am Ende von jedem Befehl
 
+#Code
 https://github.com/auto-intern/marie/blob/master/Projects/helloworld.cpp
