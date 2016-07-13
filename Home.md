@@ -48,10 +48,6 @@
 
 >>[[Felder]]
 
->>[[Netzwerke]]
-
->>[[Topologie]]
-
 >>[[Messungen]]
 
 >>[[Elektrostatische Aufladung]]
@@ -64,6 +60,9 @@
 
 >>[[Strombelastbarkeit]]
 
+>>[[Netzwerke]]
+
+>>>[[Topologie]]
 
 ###Betrieb
 >[[Das Berufsbild des Industrieelektrikers]]
