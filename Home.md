@@ -2,6 +2,24 @@
 
 [[Abisolieren von Leitungen]]
 
+>####Programmierelemente
+
+>>[[Kontrollstrukturen]]
+
+>>[[Präprozessordirektive]]
+
+>>[[Maschinencode]]
+
+>>[[Assemblercode]]
+
+>>[[Datentypen]]
+
+>>[[Sheduling]]
+
+>>[[Betriebssystem]]
+
+>>[[Standartsoftware]]
+
 #Inhalt
 
 [[Home]]
@@ -13,18 +31,6 @@
 [[C plus plus]]
 
 [[Embedded Systems]]
-
->####Programmierelemente
-
->>[[Kontrollstrukturen]]
-
->>[[Datentypen]]
-
->>[[Sheduling]]
-
->>[[Betriebssystem]]
-
->>[[Standartsoftware]]
 
 >####Desktop Projekte
 
