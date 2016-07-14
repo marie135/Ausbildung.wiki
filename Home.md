@@ -14,7 +14,7 @@
 
 >>[[Assemblercode]]
 
->>[[Datentypen]]
+>>[[Fundamentale Datentypen]]
 
 >>[[Sheduling]]
 
