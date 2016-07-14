@@ -6,7 +6,7 @@
 
 ###C++
 
-[[Desktop/Embedded]]
+[[Embedded Systems]]
 
 >####Desktop Projekte
 
