@@ -10,6 +10,18 @@
 
 [[Embedded Systems]]
 
+>####Programmierelemente
+
+>>[[Kontrollstrukturen]]
+
+>>[[Datentypen]]
+
+>>[[Sheduling]]
+
+>>[[Betriebssystem]]
+
+>>[[Standartsoftware]]
+
 >####Desktop Projekte
 
 >>[[Hello World!]]
