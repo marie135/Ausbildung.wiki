@@ -6,7 +6,7 @@
 
 ###Programmieren
 
-[[C++]]
+[[C, plus, plus]]
 
 [[Embedded Systems]]
 
