@@ -2,10 +2,10 @@
 Das Programm schreibt "Hello, world!".
 
 #Gelernt
-+ include
-+ int main () {}
-+ std::cout
-+ system("pause")
++ include - bindet externe Dateien ein
++ int main () {} - Hauptfunktion
++ std::cout - Ausgabe
++ system("pause") - Programm schließt nicht automatisch
 + ; am Ende von jedem Befehl
 
 #Code
