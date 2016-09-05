@@ -3,4 +3,4 @@ Spannung ist eine physikalische Größe. Sie gibt an, wie viel Energie aufgewend
 Das Formelzeichen der Spannung ist U und die Einheit ist Volt [V].
 
 ##Messung und Berechnung
-Um Spannung zu messen wird ein Voltmeter verwendet (siehe [[Messungen]]). Berechnet wird die Spannung mit der Formel   **U=I*R**.
+Um Spannung zu messen wird ein Voltmeter verwendet (siehe [[Messungen]]). Berechnet wird die Spannung mit der Formel   **U=I*R**. Das Voltmeter wird parallel eingebaut.
